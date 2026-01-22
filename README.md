@@ -8,11 +8,11 @@
 <Br>
 <h1>Un poco sobre mí! 😎</h1>
 
-- 🏫 Soy estudiante de último año de ingeniería electrónica
--  😄 Prefiero que me digas Sele
-- 🔭 Estoy en búsqueda de nuevos proyectos 
-- 💬 Pregúntame sobre algoritmos de machine learning y sistemas operativos en timepo real  📊🤖🧠
-- ⚡ Me encanta andar en bicicleta
+- 📖 Soy estudiante de último año de ingeniería electrónica
+- 😄 Prefiero que me digas Sele
+- 🔍 Estoy en búsqueda de nuevos proyectos 
+- 💬 Pregúntame sobre algoritmos de machine learning y sistemas operativos en timepo real  
+- 🚴‍♂️ Me encanta andar en bicicleta
   
 <hr>
 <br>
