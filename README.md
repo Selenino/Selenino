@@ -1,10 +1,5 @@
 ## Hi there 👋
 
-<p align="center">
-  <img src="https://miro.medium.com/max/2048/1*OohqW5DGh9CQS4hLY5FXzA.png" height="230"/>
-</p>
-<hr>
-<h1 align="center">Soy <a href="https://github.com/Selenino">Selene Niño Pan<a><img src="https://github.com/Kathryn-Jie/Kathryn-Jie/blob/main/wave.gif" width="60px"/></h1>
 <Br>
 <h1>Un poco sobre mí! 😎</h1>
 
