@@ -15,12 +15,36 @@
 - ⚡ Me encanta andar en bicicleta
   
 <hr>
-<Br>
+<br>
+
 <h1 align="center">Contáctame! 📬</h1>
-<Br>
+<br>
+
 <p align="center">
-<a href="https://www.linkedin.com/in/selenenino" target="blank"><img align="center" src="https://img.shields.io/badge/Arya Manjaramkar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;&nbsp;  <a href="seleneninopan@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/aryagm01@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>    &nbsp;&nbsp;&nbsp;       <a href="https://www.github.com/Selenino" target="blank"><img align="center" src="https://img.shields.io/badge/Aryagm-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/selenenino" target="_blank">
+    <img align="center"
+         src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+         alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <!-- Gmail (correo) -->
+  <a href="mailto:seleneninopan@gmail.com">
+    <img align="center"
+         src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"
+         alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+
+  <!-- GitHub -->
+  <a href="https://www.github.com/Selenino" target="_blank">
+    <img align="center"
+         src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"
+         alt="GitHub" />
+  </a>
 </p>
+
   
 <Br>
 <hr>
